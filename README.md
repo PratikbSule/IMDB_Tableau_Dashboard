@@ -34,8 +34,6 @@ An interactive Tableau dashboard analyzing **5,562 IMDb titles** across release 
 ```text
 IMDb_Movies_Analysis/
 ├── README.md
-├── data/
-│   └── IMDb_movies.csv
 ├── image/
 │   └── Dashboard.png
 └── workbook/
