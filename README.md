@@ -2,7 +2,7 @@
 
 An interactive Tableau dashboard analyzing **5,562 IMDb titles** across release years, genres, critical ratings, and directors (1915–2025).
 
-🔗 **Interactive Dashboard:** [View Live on Tableau Public](https://public.tableau.com:9443/views/imdb_movies_dashboard6_17963628702680/Dashboard1?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+🔗 **Interactive Dashboard:** [View Live on Tableau Public](https://public.tableau.com/app/profile/pratik.sule6144/viz/imdb_movies_dashboard6_17963628702680/Dashboard1)
 
 ---
 
